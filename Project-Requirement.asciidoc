@@ -6,4 +6,4 @@ Visual Studio
 
 Windows/Mac OS
 
-
+intel core i7 RAM 8G GTX1050
