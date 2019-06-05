@@ -3,8 +3,9 @@
 ![](https://user-images.githubusercontent.com/23074069/58947427-e19bcc80-87c2-11e9-8b0b-8b58e91c0e12.png)
 ` Overall system of ZZASE `
 
-![](https://user-images.githubusercontent.com/23074069/58947447-eeb8bb80-87c2-11e9-975e-337baa410a6d.png)
 # Core Class Description
+![](https://user-images.githubusercontent.com/23074069/58947447-eeb8bb80-87c2-11e9-975e-337baa410a6d.png)
+
 > 1. KinectInterop
 
 ` Class that implements multiple methods to get joint information using PointType or PointData `
