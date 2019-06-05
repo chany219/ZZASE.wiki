@@ -1,0 +1,9 @@
+Unity Ver. 2018 or later
+
+C#
+
+Visual Studio
+
+Windows/Mac OS
+
+
