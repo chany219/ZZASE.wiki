@@ -1,7 +1,3 @@
-Welcome to the ZZASE wiki!
-
-
-
 ## Welcome to the ZZASE Wiki!
 This is a Wiki page of our project, "ZZASE"
 
