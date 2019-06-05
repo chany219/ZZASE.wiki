@@ -1,9 +1,0 @@
-Unity Ver. 2018 or later
-
-C#
-
-Visual Studio 2017
-
-Windows/Mac OS
-
-intel core i7 RAM 8G GTX1050
