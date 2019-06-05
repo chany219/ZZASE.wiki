@@ -6,7 +6,7 @@ Welcome to the ZZASE wiki!
 This is a Wiki page of our project, "ZZASE"
 
 
-<img src="https://user-images.githubusercontent.com/26893019/58947637-448d6380-87c3-11e9-8bfe-69c1c56e8e4a.png" height=300></img>
+<img src="https://user-images.githubusercontent.com/26893019/58947637-448d6380-87c3-11e9-8bfe-69c1c56e8e4a.png" height=500></img>
   
 
 ### Page of our Wiki
