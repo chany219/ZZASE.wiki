@@ -2,7 +2,7 @@ Motivation
 
 
 <image>
-
+<img src="https://user-images.githubusercontent.com/26893019/58945938-c8455100-87bf-11e9-81dc-892bb9bd8e02.jpg" height=300></img>
 건강을 위해 운동을 하는 사람들이 많아졌다
 
 하지만 정확하지 않은 자세로 운동을 하는 것은 큰 부상으로 이어질 수 있고
