@@ -2,8 +2,8 @@ Welcome to the ZZASE wiki!
 
 
 
-## Welcome to the killtheking Wiki!
-This is a Wiki page of our project, "Kill the King"
+## Welcome to the ZZASE Wiki!
+This is a Wiki page of our project, "ZZASE"
 
 
 <img src="https://user-images.githubusercontent.com/26893019/33815860-3db04c58-de78-11e7-8bd4-992aaaa8d19e.png" height=300></img>
@@ -14,6 +14,7 @@ This is a Wiki page of our project, "Kill the King"
 <img src="https://github.com/chany219/killtheking/blob/master/citizen.png?raw=true)" height=100></img>
 
 Home
+
 1. [Main Goal & Description](https://github.com/chany219/killtheking/wiki/1.-Main-Goal-&-Description)
 
 2. [Planning & Concept](https://github.com/chany219/killtheking/wiki/2.-Planning-&-Concept)
