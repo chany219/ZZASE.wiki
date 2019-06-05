@@ -17,7 +17,7 @@ Home
 
 3. [Contents & Modification](https://github.com/chany219/killtheking/wiki/3.-Contents)
 
-4. [Key features & Technology](https://github.com/chany219/killtheking/wiki/4.-Key-features-&-Technology)
+4. [Key features & Technology](https://github.com/chany219/ZZASE/wiki/Key-Feature-of-ZZASE)
 
 5. [Timeline](https://github.com/chany219/killtheking/wiki/5.-TimeLine)  
 
