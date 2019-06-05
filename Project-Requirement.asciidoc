@@ -2,7 +2,7 @@ Unity Ver. 2018 or later
 
 C#
 
-Visual Studio
+Visual Studio 2017
 
 Windows/Mac OS
 
