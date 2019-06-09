@@ -1,8 +1,8 @@
 ## Project Requirement
 ```
-1. IDE : Visual Studio C#
-2. Editor : Unity
-3. OS : Window (Not supported for other OS such as macOS / Linux)
+1. IDE : Visual Studio C# (or other IDE supporting C# language)
+2. Editor : Unity Engine
+3. OS : Microsoft Windows (Not supported for other OS such as macOS / Linux)
 4. Kinect V2 is required for users to execute ZZASE (Kinect V1 is not supported)
 ```
 
