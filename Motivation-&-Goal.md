@@ -1,30 +1,38 @@
+# Motivation
 
-<img src="https://user-images.githubusercontent.com/26893019/58945938-c8455100-87bf-11e9-81dc-892bb9bd8e02.jpg" height=300></img>
+## **1. Exercising is Trend**      <img width = "8%" height = "8%" src="https://user-images.githubusercontent.com/23074069/59158550-85081c80-8af6-11e9-9c78-2ed5c13fbf03.png"></img>
 
-
-Exercise is one of the trends in nowaday.
-People exercise because they want Healthy and Beauty body.
-
-But injury
-
-1. 올바른 자세로 운동해야 효율이 올라감
-2. 정확하지 않은 자세로 운동하는 것은 큰 부상을 유발할 수 있다.
-3. Cost of Personal Training is Expensive
-
-개인 트레이너를 고용하지 않고 올바른 자세로 운동할 수 있을까?
+> Recently, many people are interested in health and well-being.      
+> So, there are lots of fitness center in Korea. 
+> These days, exercising is not choice but necessity. 
 
 
-건강을 위해 운동을 하는 사람들이 많아졌다
+## **2. Personal Training cost is very expensive**         <img width = "8%" height = "8%" src="https://user-images.githubusercontent.com/23074069/59158553-889ba380-8af6-11e9-8380-e55f377ee75f.png"></img>
+> You know, there are lots of fitness center, and they are providing 
+> Customers with nice personal training system.
+> However, it is very expensive for students or low-income workers
+>  to pay for it.
 
-하지만 정확하지 않은 자세로 운동을 하는 것은 큰 부상으로 이어질 수 있고
-운동이 정확한 자세로 이루어져야만 최적의 운동 효과를 누릴 수 있다.
+## **3. Wrong posture causes athletic injuries**           <img width = "8%" height = "8%" src="https://user-images.githubusercontent.com/23074069/59158554-8afdfd80-8af6-11e9-9a7b-f29d04bd1f1c.png"></img>
+> It is very important to exercise in a right manner.
+> If you exercise in inaccurate posture, it causes serious injury.
+> However, it is difficult to get right information.
 
-사람들은 개인 트레이너 서비스를 신청하여서 위와 같은 문제점을 해결하려 하지만
-개인 트레이닝의 비용은 매우 부담스럽다
+## 4. Fitness center wants to get more customers         <img width = "8%" height = "8%" src="https://user-images.githubusercontent.com/23074069/59158557-8cc7c100-8af6-11e9-9d46-35929ac6364d.png"></img>
+> Because of P.T.'s characteristics, trainer has to coach 1:1, 
+> so the fitness center cant’t accommodate lots of customers.
+> This system limits the profits and not efficient.
 
-우리는 신체의 관절 정보를 얻을 수 있는 키넥트 디바이스를 통해 운동 시 정확한 자세를 알려주고
-다양한 시점의 운동 자세를 보여줌으로써 정확한 자세로 안전하게 운동을 할 수 있는 시스템을 완성하고자 하였다,
 
+<hr>
 
-<>
+# Goal    <img width = "8%" height = "8%" src = "https://user-images.githubusercontent.com/23074069/59158632-01e7c600-8af8-11e9-918e-67f991b348c4.png"></img>                     
+
+#### 1. Accurate and Intuitive fitness trainingguide system             
+
+#### 2. Cost-Effective Personal Training System
+
+#### 3. Monetization by fitness center and home (No have time & place constraint)
+
+#### 4. Application that can Correct User’s posture in accurate way.          
 
