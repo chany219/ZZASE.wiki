@@ -7,22 +7,16 @@ This is a Wiki page of our project, "ZZASE"
 
 ### Page of our Wiki
 
-<img src="https://github.com/chany219/killtheking/blob/master/citizen.png?raw=true)" height=100></img>
-
 Home
 
-1. [Main Goal & Description](https://github.com/chany219/killtheking/wiki/1.-Main-Goal-&-Description)
+1. [What is ZZASE?](https://github.com/chany219/ZZASE/wiki/What-is-ZZASE-%3F)
 
-2. [Planning & Concept](https://github.com/chany219/killtheking/wiki/2.-Planning-&-Concept)
+2. [Motivation & Goal](https://github.com/chany219/ZZASE/wiki/Motivation-&-Goal)
 
-3. [Contents & Modification](https://github.com/chany219/killtheking/wiki/3.-Contents)
+3. [Key Feature of ZZASE](https://github.com/chany219/ZZASE/wiki/Key-Feature-of-ZZASE)
 
-4. [Key features & Technology](https://github.com/chany219/ZZASE/wiki/Key-Feature-of-ZZASE)
+4. [Technology](https://github.com/chany219/ZZASE/wiki/Technology)
 
-5. [Timeline](https://github.com/chany219/killtheking/wiki/5.-TimeLine)  
+5. [API & Core-Algorithm](https://github.com/chany219/ZZASE/wiki/API-&-Core-Algorithm)  
 
-6. [Member info](https://github.com/chany219/killtheking/wiki/Member-Info)
-
-[DEVELOPMENT LOG](https://github.com/chany219/killtheking/wiki/Development-Log)
-
-
+6. [Marketing-Plan](https://github.com/chany219/ZZASE/wiki/Marketing-Plan)
