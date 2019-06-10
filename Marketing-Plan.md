@@ -19,9 +19,9 @@
 <br/>
 
 # SWOT Analysis
-<img src= "https://user-images.githubusercontent.com/23074069/59202530-a4c34180-8bd7-11e9-9984-2639bd698f0d.png" width = "50%" height = "50%"/>
+<img src= "https://user-images.githubusercontent.com/23074069/59202530-a4c34180-8bd7-11e9-9984-2639bd698f0d.png" width = "70%" height = "70%"/>
 
 <br/>
 
 # Business Model
-<img src = "https://user-images.githubusercontent.com/23074069/59202556-b0166d00-8bd7-11e9-8b99-c87a664e3333.png" width = "50%" height = "50%"/>
+<img src = "https://user-images.githubusercontent.com/23074069/59202556-b0166d00-8bd7-11e9-8b99-c87a664e3333.png" width = "70%" height = "70%"/>
