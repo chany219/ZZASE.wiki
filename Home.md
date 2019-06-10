@@ -7,7 +7,7 @@ This is a Wiki page of our project, "ZZASE"
 
 ### Page of our Wiki
 
-Home
+## Home
 
 1. [What is ZZASE?](https://github.com/chany219/ZZASE/wiki/What-is-ZZASE-%3F)
 
