@@ -11,14 +11,12 @@
 
 ### Page of our Wiki
 
-> 1. [What is ZZASE?](https://github.com/chany219/ZZASE/wiki/What-is-ZZASE-%3F)
+> 1. [Motivation & Goal](https://github.com/chany219/ZZASE/wiki/Motivation-&-Goal)
 
-> 2. [Motivation & Goal](https://github.com/chany219/ZZASE/wiki/Motivation-&-Goal)
+> 2. [Key Feature of ZZASE](https://github.com/chany219/ZZASE/wiki/Key-Feature-of-ZZASE)
 
-> 3. [Key Feature of ZZASE](https://github.com/chany219/ZZASE/wiki/Key-Feature-of-ZZASE)
+> 3. [Technology](https://github.com/chany219/ZZASE/wiki/Technology)
 
-> 4. [Technology](https://github.com/chany219/ZZASE/wiki/Technology)
+> 4. [API & Core-Algorithm](https://github.com/chany219/ZZASE/wiki/API-&-Core-Algorithm)  
 
-> 5. [API & Core-Algorithm](https://github.com/chany219/ZZASE/wiki/API-&-Core-Algorithm)  
-
-> 6. [Marketing-Plan](https://github.com/chany219/ZZASE/wiki/Marketing-Plan)
+> 5. [Marketing-Plan](https://github.com/chany219/ZZASE/wiki/Marketing-Plan)
